@@ -29247,6 +29247,11 @@
           <xs:documentation>A text response to the question.</xs:documentation>
         </xs:annotation>
       </xs:element>
+      <xs:element name="DecimalResponse" type="DecimalResponse" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>A decimal response to the question.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
     </xs:sequence>
   </xs:complexType>
   <xs:complexType name="Telephone">
@@ -31687,6 +31692,19 @@
     </xs:annotation>
     <xs:restriction base="xs:decimal" />
   </xs:simpleType>
+  <xs:simpleType name="DecimalResponse">
+    <xs:annotation>
+      <xs:documentation>The decimal response to the question.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Simple</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:restriction base="xs:decimal">
+      <xs:minInclusive value="0" />
+      <xs:totalDigits value="11" />
+      <xs:fractionDigits value="4" />
+    </xs:restriction>
+  </xs:simpleType>
   <xs:simpleType name="DisciplineActionLength">
     <xs:annotation>
       <xs:documentation>The length, in school days, of the disciplinary action.</xs:documentation>
@@ -31970,7 +31988,6 @@
     </xs:annotation>
     <xs:restriction base="xs:int">
       <xs:minInclusive value="0" />
-      <xs:maxInclusive value="100" />
     </xs:restriction>
   </xs:simpleType>
   <xs:simpleType name="NumericValue">
