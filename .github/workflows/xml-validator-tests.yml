@@ -1,0 +1,49 @@
+# SPDX-License-Identifier: Apache-2.0
+# Licensed to the Ed-Fi Alliance under one or more agreements.
+# The Ed-Fi Alliance licenses this file to you under the Apache License, Version 2.0.
+# See the LICENSE and NOTICES files in the project root for more information.
+
+name: XML Validator Tests
+
+on:
+  pull_request:
+    paths:
+      - 'eng/xml-validator/**'
+      - '.github/workflows/xml-validator-tests.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test-xml-validator:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./eng/xml-validator
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+    - name: Install Poetry
+      run: pipx install poetry
+
+    - name: Set up Python 3.12
+      uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+      with:
+        python-version: '3.12'
+        cache: "poetry"
+        cache-dependency-path: eng/xml-validator/poetry.lock
+
+    - name: Install dependencies
+      run: poetry env use "3.12" && poetry install
+
+    - name: Lint (flake8)
+      run: poetry run flake8
+
+    - name: Check formatting (black)
+      run: poetry run black --check .
+
+    - name: Run unit tests with coverage
+      # Coverage options and the 100% threshold are configured in pyproject.toml
+      run: poetry run pytest

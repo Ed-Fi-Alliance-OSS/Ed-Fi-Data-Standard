@@ -153,6 +153,27 @@ Example descriptor validation:
 
 This script is designed to be used in GitHub Actions workflows for automated validation on pull requests. See the repository's `.github/workflows/` directory for the workflow configuration.
 
+## Unit Tests
+
+The validator has a pytest suite in `tests/` that generates its own tiny XML, XSD, and descriptor
+fixtures under a temporary directory. It also runs the script end-to-end against the sample data in
+`testing/`. Coverage (line and branch) is measured for `validate_xml.py` and the run fails if combined
+line+branch coverage drops below 100%.
+
+From the `eng/xml-validator` directory:
+
+```shell
+poetry install
+poetry run pytest                  # runs tests and prints a coverage report
+poetry run pytest --cov-report=html  # optional: HTML report in htmlcov/
+poetry run flake8
+poetry run black --check .
+```
+
+The `XML Validator Tests` GitHub Actions workflow runs these checks on pull requests that change
+anything under `eng/xml-validator/`. Please run the tests before upgrading any of the validator's
+dependencies (for example, Dependabot updates to `black` or `lxml`).
+
 ## Testing the Script
 
 For rapid testing on a small data set, run the following from the `eng` directory:
