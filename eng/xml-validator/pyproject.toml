@@ -13,6 +13,21 @@ lxml = ">=4.9,<7.0"
 [tool.poetry.group.dev.dependencies]
 flake8 = "^7.3.0"
 black = "^26.3.1"
+pytest = "^9.2.0"
+pytest-cov = "^7.1.0"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--cov --cov-report=term-missing"
+
+[tool.coverage.run]
+source = ["validate_xml"]
+branch = true
+
+[tool.coverage.report]
+fail_under = 100
+show_missing = true
 
 [build-system]
 requires = ["poetry-core"]

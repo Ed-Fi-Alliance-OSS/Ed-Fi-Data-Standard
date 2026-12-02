@@ -21,3 +21,8 @@ Thumbs.db
 
 # Test outputs
 validation_output.txt
+# Test and coverage outputs
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml

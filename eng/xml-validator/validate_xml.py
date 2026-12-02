@@ -85,7 +85,7 @@ class XMLValidator:
             if not schema_file:
                 self.add_error(
                     ValidationError(
-                        str(xml_file), 1, f"No corresponding schema file found"
+                        str(xml_file), 1, "No corresponding schema file found"
                     )
                 )
                 return
@@ -143,7 +143,9 @@ class XMLValidator:
             root = xml_doc.getroot()
 
             # Get the xsi:schemaLocation attribute
-            schema_location = root.get('{http://www.w3.org/2001/XMLSchema-instance}schemaLocation')
+            schema_location = root.get(
+                "{http://www.w3.org/2001/XMLSchema-instance}schemaLocation"
+            )
 
             if schema_location:
                 # The schemaLocation attribute contains pairs of namespace URI and schema location
@@ -179,7 +181,9 @@ class XMLValidator:
                 )
             )
 
-    def _validate_element_descriptors(self, element, xml_file: Path, line_number: int) -> None:
+    def _validate_element_descriptors(
+        self, element, xml_file: Path, line_number: int
+    ) -> None:
         """Recursively validate descriptor URIs in XML elements."""
         # Check element text for descriptor URIs
         if element.text:
@@ -197,10 +201,12 @@ class XMLValidator:
         # Recursively process child elements
         for child in element:
             # Get approximate line number (lxml provides this)
-            child_line = getattr(child, 'sourceline', line_number)
+            child_line = getattr(child, "sourceline", line_number)
             self._validate_element_descriptors(child, xml_file, child_line)
 
-    def _validate_text_for_descriptors(self, text: str, xml_file: Path, line_number: int) -> None:
+    def _validate_text_for_descriptors(
+        self, text: str, xml_file: Path, line_number: int
+    ) -> None:
         """Validate descriptor URIs found in text content."""
         for match in self.DESCRIPTOR_PATTERN.finditer(text):
             namespace = match.group("namespace")
@@ -440,7 +446,9 @@ def main():
     args = parser.parse_args()
 
     # Convert relative paths to absolute paths based on script location
-    script_dir = Path(__file__).parent.parent.parent  # Go up two levels from eng/xml-validator to root
+    script_dir = Path(
+        __file__
+    ).parent.parent.parent  # Go up two levels from eng/xml-validator to root
 
     # Handle both relative and absolute paths
     if Path(args.samples_dir).is_absolute():
