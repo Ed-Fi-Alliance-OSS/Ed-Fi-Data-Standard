@@ -229,7 +229,6 @@
 		<NameOfInstitution>Communities in Schools</NameOfInstitution>
 		<ShortNameOfInstitution>CIS</ShortNameOfInstitution>
 		<EducationOrganizationCategory>uri://ed-fi.org/EducationOrganizationCategoryDescriptor#Other</EducationOrganizationCategory>
-		<EducationOrganizationCategory>uri://gbisd.edu/EducationOrganizationCategoryDescriptor#Community Organization</EducationOrganizationCategory>
 		<CommunityOrganizationId>19</CommunityOrganizationId>
 	</CommunityOrganization>
 	<CommunityProvider>

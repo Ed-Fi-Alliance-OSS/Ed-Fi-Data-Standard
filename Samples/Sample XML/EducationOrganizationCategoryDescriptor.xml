@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:ann="http://ed-fi.org/annotation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../../Schemas/Bulk/Interchange-Descriptors.xsd">
-	<EducationOrganizationCategoryDescriptor>
-		<CodeValue>Community Organization</CodeValue>
-		<ShortDescription>Community Organization</ShortDescription>
-		<Description>A community-based organization that partners with the district to provide services to students.</Description>
-		<Namespace>uri://gbisd.edu/EducationOrganizationCategoryDescriptor</Namespace>
-	</EducationOrganizationCategoryDescriptor>
-</InterchangeDescriptors>
