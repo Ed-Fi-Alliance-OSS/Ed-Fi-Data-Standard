@@ -175,7 +175,6 @@
 	<School id="SCOL_255901107">
 		<NameOfInstitution>Grand Bend Elementary School</NameOfInstitution>
 		<ShortNameOfInstitution>GBES</ShortNameOfInstitution>
-		<EducationOrganizationCategory>uri://ed-fi.org/EducationOrganizationCategoryDescriptor#School</EducationOrganizationCategory>
 		<Address>
 			<StreetNumberName>52 Halsey Ave.</StreetNumberName>
 			<City>Grand Bend</City>
@@ -234,7 +233,6 @@
 	</CommunityOrganization>
 	<CommunityProvider>
 		<NameOfInstitution>Communities in Schools of Grand Bend</NameOfInstitution>
-		<EducationOrganizationCategory>uri://ed-fi.org/EducationOrganizationCategoryDescriptor#Other</EducationOrganizationCategory>
 		<CommunityProviderId>19255901</CommunityProviderId>
 		<CommunityOrganizationReference>
 			<CommunityOrganizationIdentity>
