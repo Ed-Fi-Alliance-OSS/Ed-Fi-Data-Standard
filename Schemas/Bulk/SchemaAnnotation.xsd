@@ -60,6 +60,7 @@
       <xs:enumeration value="CertificationStandardDescriptor" />
       <xs:enumeration value="CharterApprovalAgencyTypeDescriptor" />
       <xs:enumeration value="CharterStatusDescriptor" />
+      <xs:enumeration value="ChoiceStatusDescriptor" />
       <xs:enumeration value="CitizenshipStatusDescriptor" />
       <xs:enumeration value="ClassroomPositionDescriptor" />
       <xs:enumeration value="CohortScopeDescriptor" />
@@ -180,6 +181,7 @@
       <xs:enumeration value="LocalEducationAgencyCategoryDescriptor" />
       <xs:enumeration value="MagnetSpecialProgramEmphasisSchoolDescriptor" />
       <xs:enumeration value="MediumOfInstructionDescriptor" />
+      <xs:enumeration value="MeetingTypeDescriptor" />
       <xs:enumeration value="MethodCreditEarnedDescriptor" />
       <xs:enumeration value="MigrantEducationProgramServiceDescriptor" />
       <xs:enumeration value="ModelEntityDescriptor" />
@@ -194,7 +196,9 @@
       <xs:enumeration value="OpenStaffPositionReasonDescriptor" />
       <xs:enumeration value="OperationalStatusDescriptor" />
       <xs:enumeration value="OtherNameTypeDescriptor" />
+      <xs:enumeration value="ParticipantTypeDescriptor" />
       <xs:enumeration value="ParticipationDescriptor" />
+      <xs:enumeration value="ParticipationMethodDescriptor" />
       <xs:enumeration value="ParticipationStatusDescriptor" />
       <xs:enumeration value="PathMilestoneStatusDescriptor" />
       <xs:enumeration value="PathMilestoneTypeDescriptor" />
@@ -204,6 +208,9 @@
       <xs:enumeration value="PerformanceEvaluationTypeDescriptor" />
       <xs:enumeration value="PerformanceLevelDescriptor" />
       <xs:enumeration value="PersonalInformationVerificationDescriptor" />
+      <xs:enumeration value="PlanChoiceTypeDescriptor" />
+      <xs:enumeration value="PlanDesignationDescriptor" />
+      <xs:enumeration value="PlanGoalTypeDescriptor" />
       <xs:enumeration value="PlatformTypeDescriptor" />
       <xs:enumeration value="PopulationServedDescriptor" />
       <xs:enumeration value="PostingResultDescriptor" />
