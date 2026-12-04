@@ -57,6 +57,7 @@ The Descriptor interchange is used to describe metadata about the descriptors an
         <xs:element name="CertificationStandardDescriptor" type="CertificationStandardDescriptor" />
         <xs:element name="CharterApprovalAgencyTypeDescriptor" type="CharterApprovalAgencyTypeDescriptor" />
         <xs:element name="CharterStatusDescriptor" type="CharterStatusDescriptor" />
+        <xs:element name="ChoiceStatusDescriptor" type="ChoiceStatusDescriptor" />
         <xs:element name="CitizenshipStatusDescriptor" type="CitizenshipStatusDescriptor" />
         <xs:element name="ClassroomPositionDescriptor" type="ClassroomPositionDescriptor" />
         <xs:element name="CohortScopeDescriptor" type="CohortScopeDescriptor" />
@@ -176,6 +177,7 @@ The Descriptor interchange is used to describe metadata about the descriptors an
         <xs:element name="LocaleDescriptor" type="LocaleDescriptor" />
         <xs:element name="MagnetSpecialProgramEmphasisSchoolDescriptor" type="MagnetSpecialProgramEmphasisSchoolDescriptor" />
         <xs:element name="MediumOfInstructionDescriptor" type="MediumOfInstructionDescriptor" />
+        <xs:element name="MeetingTypeDescriptor" type="MeetingTypeDescriptor" />
         <xs:element name="MethodCreditEarnedDescriptor" type="MethodCreditEarnedDescriptor" />
         <xs:element name="MigrantEducationProgramServiceDescriptor" type="MigrantEducationProgramServiceDescriptor" />
         <xs:element name="ModelEntityDescriptor" type="ModelEntityDescriptor" />
@@ -190,7 +192,9 @@ The Descriptor interchange is used to describe metadata about the descriptors an
         <xs:element name="OpenStaffPositionReasonDescriptor" type="OpenStaffPositionReasonDescriptor" />
         <xs:element name="OperationalStatusDescriptor" type="OperationalStatusDescriptor" />
         <xs:element name="OtherNameTypeDescriptor" type="OtherNameTypeDescriptor" />
+        <xs:element name="ParticipantTypeDescriptor" type="ParticipantTypeDescriptor" />
         <xs:element name="ParticipationDescriptor" type="ParticipationDescriptor" />
+        <xs:element name="ParticipationMethodDescriptor" type="ParticipationMethodDescriptor" />
         <xs:element name="ParticipationStatusDescriptor" type="ParticipationStatusDescriptor" />
         <xs:element name="PathMilestoneStatusDescriptor" type="PathMilestoneStatusDescriptor" />
         <xs:element name="PathMilestoneTypeDescriptor" type="PathMilestoneTypeDescriptor" />
@@ -200,6 +204,9 @@ The Descriptor interchange is used to describe metadata about the descriptors an
         <xs:element name="PerformanceEvaluationTypeDescriptor" type="PerformanceEvaluationTypeDescriptor" />
         <xs:element name="PerformanceLevelDescriptor" type="PerformanceLevelDescriptor" />
         <xs:element name="PersonalInformationVerificationDescriptor" type="PersonalInformationVerificationDescriptor" />
+        <xs:element name="PlanChoiceTypeDescriptor" type="PlanChoiceTypeDescriptor" />
+        <xs:element name="PlanDesignationDescriptor" type="PlanDesignationDescriptor" />
+        <xs:element name="PlanGoalTypeDescriptor" type="PlanGoalTypeDescriptor" />
         <xs:element name="PlatformTypeDescriptor" type="PlatformTypeDescriptor" />
         <xs:element name="PopulationServedDescriptor" type="PopulationServedDescriptor" />
         <xs:element name="PostSecondaryEventCategoryDescriptor" type="PostSecondaryEventCategoryDescriptor" />
