@@ -9335,6 +9335,17 @@
       <xs:extension base="DescriptorType" />
     </xs:complexContent>
   </xs:complexType>
+  <xs:complexType name="ChoiceStatusDescriptor">
+    <xs:annotation>
+      <xs:documentation>The status of a plan choice, such as selected, recommended, or completed.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Descriptor</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:complexContent>
+      <xs:extension base="DescriptorType" />
+    </xs:complexContent>
+  </xs:complexType>
   <xs:complexType name="CitizenshipStatusDescriptor">
     <xs:annotation>
       <xs:documentation>An indicator of whether or not the person is a U.S. citizen.</xs:documentation>
@@ -10655,6 +10666,17 @@
       <xs:extension base="DescriptorType" />
     </xs:complexContent>
   </xs:complexType>
+  <xs:complexType name="MeetingTypeDescriptor">
+    <xs:annotation>
+      <xs:documentation>The purpose of a meeting held about a student graduation plan.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Descriptor</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:complexContent>
+      <xs:extension base="DescriptorType" />
+    </xs:complexContent>
+  </xs:complexType>
   <xs:complexType name="MethodCreditEarnedDescriptor">
     <xs:annotation>
       <xs:documentation>The method the credits were earned, for example:  Classroom, Examination, Transfer.</xs:documentation>
@@ -10809,9 +10831,31 @@
       <xs:extension base="DescriptorType" />
     </xs:complexContent>
   </xs:complexType>
+  <xs:complexType name="ParticipantTypeDescriptor">
+    <xs:annotation>
+      <xs:documentation>The role of a person who took part in a graduation plan meeting.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Descriptor</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:complexContent>
+      <xs:extension base="DescriptorType" />
+    </xs:complexContent>
+  </xs:complexType>
   <xs:complexType name="ParticipationDescriptor">
     <xs:annotation>
       <xs:documentation>This descriptor defines participation in a yearly English language assessment.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Descriptor</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:complexContent>
+      <xs:extension base="DescriptorType" />
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="ParticipationMethodDescriptor">
+    <xs:annotation>
+      <xs:documentation>How a participant took part in a graduation plan meeting.</xs:documentation>
       <xs:appinfo>
         <ann:TypeGroup>Descriptor</ann:TypeGroup>
       </xs:appinfo>
@@ -10911,6 +10955,39 @@
   <xs:complexType name="PersonalInformationVerificationDescriptor">
     <xs:annotation>
       <xs:documentation>The evidence presented to verify one's personal identity; for example: driver's license, passport, birth certificate, etc.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Descriptor</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:complexContent>
+      <xs:extension base="DescriptorType" />
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="PlanChoiceTypeDescriptor">
+    <xs:annotation>
+      <xs:documentation>The kind of selection recorded in a graduation plan, such as a career cluster, major, or post-secondary plan.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Descriptor</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:complexContent>
+      <xs:extension base="DescriptorType" />
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="PlanDesignationDescriptor">
+    <xs:annotation>
+      <xs:documentation>Whether a student graduation plan is the student's primary plan or an alternative plan.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Descriptor</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:complexContent>
+      <xs:extension base="DescriptorType" />
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="PlanGoalTypeDescriptor">
+    <xs:annotation>
+      <xs:documentation>The category of a goal in a graduation plan.</xs:documentation>
       <xs:appinfo>
         <ann:TypeGroup>Descriptor</ann:TypeGroup>
       </xs:appinfo>
@@ -23464,6 +23541,15 @@
     </xs:annotation>
     <xs:restriction base="DescriptorReferenceType" />
   </xs:simpleType>
+  <xs:simpleType name="ChoiceStatusDescriptorReferenceType">
+    <xs:annotation>
+      <xs:documentation>The status of a plan choice, such as selected, recommended, or completed.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Extended Descriptor Reference</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:restriction base="DescriptorReferenceType" />
+  </xs:simpleType>
   <xs:simpleType name="CitizenshipStatusDescriptorReferenceType">
     <xs:annotation>
       <xs:documentation>An indicator of whether or not the person is a U.S. citizen.</xs:documentation>
@@ -24544,6 +24630,15 @@
     </xs:annotation>
     <xs:restriction base="DescriptorReferenceType" />
   </xs:simpleType>
+  <xs:simpleType name="MeetingTypeDescriptorReferenceType">
+    <xs:annotation>
+      <xs:documentation>The purpose of a meeting held about a student graduation plan.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Extended Descriptor Reference</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:restriction base="DescriptorReferenceType" />
+  </xs:simpleType>
   <xs:simpleType name="MethodCreditEarnedDescriptorReferenceType">
     <xs:annotation>
       <xs:documentation>The method the credits were earned, for example:  Classroom, Examination, Transfer.</xs:documentation>
@@ -24670,9 +24765,27 @@
     </xs:annotation>
     <xs:restriction base="DescriptorReferenceType" />
   </xs:simpleType>
+  <xs:simpleType name="ParticipantTypeDescriptorReferenceType">
+    <xs:annotation>
+      <xs:documentation>The role of a person who took part in a graduation plan meeting.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Extended Descriptor Reference</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:restriction base="DescriptorReferenceType" />
+  </xs:simpleType>
   <xs:simpleType name="ParticipationDescriptorReferenceType">
     <xs:annotation>
       <xs:documentation>This descriptor defines participation in a yearly English language assessment.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Extended Descriptor Reference</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:restriction base="DescriptorReferenceType" />
+  </xs:simpleType>
+  <xs:simpleType name="ParticipationMethodDescriptorReferenceType">
+    <xs:annotation>
+      <xs:documentation>How a participant took part in a graduation plan meeting.</xs:documentation>
       <xs:appinfo>
         <ann:TypeGroup>Extended Descriptor Reference</ann:TypeGroup>
       </xs:appinfo>
@@ -24754,6 +24867,33 @@
   <xs:simpleType name="PersonalInformationVerificationDescriptorReferenceType">
     <xs:annotation>
       <xs:documentation>The evidence presented to verify one's personal identity; for example: driver's license, passport, birth certificate, etc.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Extended Descriptor Reference</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:restriction base="DescriptorReferenceType" />
+  </xs:simpleType>
+  <xs:simpleType name="PlanChoiceTypeDescriptorReferenceType">
+    <xs:annotation>
+      <xs:documentation>The kind of selection recorded in a graduation plan, such as a career cluster, major, or post-secondary plan.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Extended Descriptor Reference</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:restriction base="DescriptorReferenceType" />
+  </xs:simpleType>
+  <xs:simpleType name="PlanDesignationDescriptorReferenceType">
+    <xs:annotation>
+      <xs:documentation>Whether a student graduation plan is the student's primary plan or an alternative plan.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Extended Descriptor Reference</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:restriction base="DescriptorReferenceType" />
+  </xs:simpleType>
+  <xs:simpleType name="PlanGoalTypeDescriptorReferenceType">
+    <xs:annotation>
+      <xs:documentation>The category of a goal in a graduation plan.</xs:documentation>
       <xs:appinfo>
         <ann:TypeGroup>Extended Descriptor Reference</ann:TypeGroup>
       </xs:appinfo>
