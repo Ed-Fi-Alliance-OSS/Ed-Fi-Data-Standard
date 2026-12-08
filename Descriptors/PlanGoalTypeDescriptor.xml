@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:ann="http://ed-fi.org/annotation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../Schemas/Bulk/Interchange-Descriptors.xsd">
+	<PlanGoalTypeDescriptor>
+		<CodeValue>Academic Goal</CodeValue>
+		<ShortDescription>Academic Goal</ShortDescription>
+		<Description>A goal related to the student's academic achievement.</Description>
+		<Namespace>uri://ed-fi.org/PlanGoalTypeDescriptor</Namespace>
+	</PlanGoalTypeDescriptor>
+	<PlanGoalTypeDescriptor>
+		<CodeValue>Career Goal</CodeValue>
+		<ShortDescription>Career Goal</ShortDescription>
+		<Description>A goal related to the student's future career, such as Veterinarian.</Description>
+		<Namespace>uri://ed-fi.org/PlanGoalTypeDescriptor</Namespace>
+	</PlanGoalTypeDescriptor>
+	<PlanGoalTypeDescriptor>
+		<CodeValue>Postsecondary Goal</CodeValue>
+		<ShortDescription>Postsecondary Goal</ShortDescription>
+		<Description>A goal related to what the student plans to do after high school.</Description>
+		<Namespace>uri://ed-fi.org/PlanGoalTypeDescriptor</Namespace>
+	</PlanGoalTypeDescriptor>
+</InterchangeDescriptors>

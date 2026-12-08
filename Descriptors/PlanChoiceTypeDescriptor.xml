@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:ann="http://ed-fi.org/annotation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../Schemas/Bulk/Interchange-Descriptors.xsd">
+	<PlanChoiceTypeDescriptor>
+		<CodeValue>Academy</CodeValue>
+		<ShortDescription>Academy</ShortDescription>
+		<Description>A school academy or small learning community the student chose.</Description>
+		<Namespace>uri://ed-fi.org/PlanChoiceTypeDescriptor</Namespace>
+	</PlanChoiceTypeDescriptor>
+	<PlanChoiceTypeDescriptor>
+		<CodeValue>Career Cluster</CodeValue>
+		<ShortDescription>Career Cluster</ShortDescription>
+		<Description>A broad group of related occupations and industries, such as Health Science.</Description>
+		<Namespace>uri://ed-fi.org/PlanChoiceTypeDescriptor</Namespace>
+	</PlanChoiceTypeDescriptor>
+	<PlanChoiceTypeDescriptor>
+		<CodeValue>CTE Plan</CodeValue>
+		<ShortDescription>CTE Plan</ShortDescription>
+		<Description>A career and technical education program of study.</Description>
+		<Namespace>uri://ed-fi.org/PlanChoiceTypeDescriptor</Namespace>
+	</PlanChoiceTypeDescriptor>
+	<PlanChoiceTypeDescriptor>
+		<CodeValue>Local Opportunity</CodeValue>
+		<ShortDescription>Local Opportunity</ShortDescription>
+		<Description>A program or opportunity offered by the local school or district.</Description>
+		<Namespace>uri://ed-fi.org/PlanChoiceTypeDescriptor</Namespace>
+	</PlanChoiceTypeDescriptor>
+	<PlanChoiceTypeDescriptor>
+		<CodeValue>Major</CodeValue>
+		<ShortDescription>Major</ShortDescription>
+		<Description>A focused area of study within a career cluster, such as Sports Medicine.</Description>
+		<Namespace>uri://ed-fi.org/PlanChoiceTypeDescriptor</Namespace>
+	</PlanChoiceTypeDescriptor>
+	<PlanChoiceTypeDescriptor>
+		<CodeValue>Postsecondary Plan</CodeValue>
+		<ShortDescription>Postsecondary Plan</ShortDescription>
+		<Description>What the student plans to do after high school, such as attend a four-year college.</Description>
+		<Namespace>uri://ed-fi.org/PlanChoiceTypeDescriptor</Namespace>
+	</PlanChoiceTypeDescriptor>
+	<PlanChoiceTypeDescriptor>
+		<CodeValue>Scholarship</CodeValue>
+		<ShortDescription>Scholarship</ShortDescription>
+		<Description>A scholarship the student plans to pursue.</Description>
+		<Namespace>uri://ed-fi.org/PlanChoiceTypeDescriptor</Namespace>
+	</PlanChoiceTypeDescriptor>
+	<PlanChoiceTypeDescriptor>
+		<CodeValue>Seal</CodeValue>
+		<ShortDescription>Seal</ShortDescription>
+		<Description>A diploma seal or endorsement the student plans to earn.</Description>
+		<Namespace>uri://ed-fi.org/PlanChoiceTypeDescriptor</Namespace>
+	</PlanChoiceTypeDescriptor>
+</InterchangeDescriptors>

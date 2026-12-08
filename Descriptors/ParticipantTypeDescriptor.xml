@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:ann="http://ed-fi.org/annotation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../Schemas/Bulk/Interchange-Descriptors.xsd">
+	<ParticipantTypeDescriptor>
+		<CodeValue>Administrator</CodeValue>
+		<ShortDescription>Administrator</ShortDescription>
+		<Description>A school or district administrator who took part in the meeting.</Description>
+		<Namespace>uri://ed-fi.org/ParticipantTypeDescriptor</Namespace>
+	</ParticipantTypeDescriptor>
+	<ParticipantTypeDescriptor>
+		<CodeValue>Counselor</CodeValue>
+		<ShortDescription>Counselor</ShortDescription>
+		<Description>A school counselor who took part in the meeting.</Description>
+		<Namespace>uri://ed-fi.org/ParticipantTypeDescriptor</Namespace>
+	</ParticipantTypeDescriptor>
+	<ParticipantTypeDescriptor>
+		<CodeValue>Father</CodeValue>
+		<ShortDescription>Father</ShortDescription>
+		<Description>The student's father, who took part in the meeting.</Description>
+		<Namespace>uri://ed-fi.org/ParticipantTypeDescriptor</Namespace>
+	</ParticipantTypeDescriptor>
+	<ParticipantTypeDescriptor>
+		<CodeValue>Mother</CodeValue>
+		<ShortDescription>Mother</ShortDescription>
+		<Description>The student's mother, who took part in the meeting.</Description>
+		<Namespace>uri://ed-fi.org/ParticipantTypeDescriptor</Namespace>
+	</ParticipantTypeDescriptor>
+	<ParticipantTypeDescriptor>
+		<CodeValue>Other Representative</CodeValue>
+		<ShortDescription>Other Representative</ShortDescription>
+		<Description>A person other than a parent or guardian who represented the student in the meeting.</Description>
+		<Namespace>uri://ed-fi.org/ParticipantTypeDescriptor</Namespace>
+	</ParticipantTypeDescriptor>
+	<ParticipantTypeDescriptor>
+		<CodeValue>Parent/Step-Parent/Guardian</CodeValue>
+		<ShortDescription>Parent/Step-Parent/Guardian</ShortDescription>
+		<Description>A parent, step-parent, or legal guardian of the student who took part in the meeting.</Description>
+		<Namespace>uri://ed-fi.org/ParticipantTypeDescriptor</Namespace>
+	</ParticipantTypeDescriptor>
+	<ParticipantTypeDescriptor>
+		<CodeValue>Student</CodeValue>
+		<ShortDescription>Student</ShortDescription>
+		<Description>The student the graduation plan is for.</Description>
+		<Namespace>uri://ed-fi.org/ParticipantTypeDescriptor</Namespace>
+	</ParticipantTypeDescriptor>
+	<ParticipantTypeDescriptor>
+		<CodeValue>Teacher</CodeValue>
+		<ShortDescription>Teacher</ShortDescription>
+		<Description>A teacher who took part in the meeting.</Description>
+		<Namespace>uri://ed-fi.org/ParticipantTypeDescriptor</Namespace>
+	</ParticipantTypeDescriptor>
+	<ParticipantTypeDescriptor>
+		<CodeValue>Other</CodeValue>
+		<ShortDescription>Other</ShortDescription>
+		<Description>Other</Description>
+		<Namespace>uri://ed-fi.org/ParticipantTypeDescriptor</Namespace>
+	</ParticipantTypeDescriptor>
+</InterchangeDescriptors>

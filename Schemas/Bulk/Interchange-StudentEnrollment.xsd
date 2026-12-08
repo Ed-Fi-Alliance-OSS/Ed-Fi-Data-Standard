@@ -17,6 +17,7 @@
         <xs:element name="StudentEducationOrganizationResponsibilityAssociation" type="StudentEducationOrganizationResponsibilityAssociation" />
         <xs:element name="StudentEducationOrganizationAssociation" type="StudentEducationOrganizationAssociation" />
         <xs:element name="StudentTransportation" type="StudentTransportation" />
+        <xs:element name="StudentGraduationPlan" type="StudentGraduationPlan" />
         <xs:element name="SectionReference" type="SectionReferenceType" />
       </xs:choice>
     </xs:complexType>

@@ -501449,6 +501449,75 @@
 		</EducationOrganizationReference>
 		<GraduationSchoolYear>2021-2022</GraduationSchoolYear>
 	</GraduationPlan>
+	<StudentGraduationPlan>
+		<GraduationPlanReference>
+			<GraduationPlanIdentity>
+				<GraduationPlanType>uri://ed-fi.org/GraduationPlanTypeDescriptor#Recommended</GraduationPlanType>
+				<EducationOrganizationReference>
+					<EducationOrganizationIdentity>
+						<EducationOrganizationId>255901001</EducationOrganizationId>
+					</EducationOrganizationIdentity>
+				</EducationOrganizationReference>
+				<GraduationSchoolYear>2021-2022</GraduationSchoolYear>
+			</GraduationPlanIdentity>
+		</GraduationPlanReference>
+		<StudentReference>
+			<StudentIdentity>
+				<StudentUniqueId>604822</StudentUniqueId>
+			</StudentIdentity>
+		</StudentReference>
+		<BeginDate>2021-09-15</BeginDate>
+		<SchoolYear>2021-2022</SchoolYear>
+		<PlanChoice>
+			<PlanChoiceType>uri://ed-fi.org/PlanChoiceTypeDescriptor#Career Cluster</PlanChoiceType>
+			<PlanChoiceName>Health Science</PlanChoiceName>
+			<ChoiceStatus>uri://ed-fi.org/ChoiceStatusDescriptor#Selected</ChoiceStatus>
+		</PlanChoice>
+		<PlanChoice>
+			<PlanChoiceType>uri://ed-fi.org/PlanChoiceTypeDescriptor#Major</PlanChoiceType>
+			<PlanChoiceName>Sports Medicine</PlanChoiceName>
+			<ChoiceStatus>uri://ed-fi.org/ChoiceStatusDescriptor#Selected</ChoiceStatus>
+		</PlanChoice>
+		<PlanChoice>
+			<PlanChoiceType>uri://ed-fi.org/PlanChoiceTypeDescriptor#Postsecondary Plan</PlanChoiceType>
+			<PlanChoiceName>Four-Year College</PlanChoiceName>
+			<ChoiceStatus>uri://ed-fi.org/ChoiceStatusDescriptor#Selected</ChoiceStatus>
+		</PlanChoice>
+		<PlanDesignation>uri://ed-fi.org/PlanDesignationDescriptor#Primary</PlanDesignation>
+		<PlanName>Health Science Pathway</PlanName>
+		<FinalizedDate>2021-10-02</FinalizedDate>
+		<Meeting>
+			<MeetingType>uri://ed-fi.org/MeetingTypeDescriptor#Initial Planning Meeting</MeetingType>
+			<MeetingDate>2021-09-15</MeetingDate>
+			<MeetingNarrative>Reviewed career interest inventory results.</MeetingNarrative>
+			<Participant>
+				<ParticipantType>uri://ed-fi.org/ParticipantTypeDescriptor#Student</ParticipantType>
+				<ParticipationMethod>uri://ed-fi.org/ParticipationMethodDescriptor#In Person</ParticipationMethod>
+			</Participant>
+			<Participant>
+				<ParticipantType>uri://ed-fi.org/ParticipantTypeDescriptor#Counselor</ParticipantType>
+				<ParticipationMethod>uri://ed-fi.org/ParticipationMethodDescriptor#In Person</ParticipationMethod>
+				<StaffReference>
+					<StaffIdentity>
+						<StaffUniqueId>207283</StaffUniqueId>
+					</StaffIdentity>
+				</StaffReference>
+			</Participant>
+			<Participant>
+				<ParticipantType>uri://ed-fi.org/ParticipantTypeDescriptor#Parent/Step-Parent/Guardian</ParticipantType>
+				<ParticipationMethod>uri://ed-fi.org/ParticipationMethodDescriptor#Telephone</ParticipationMethod>
+			</Participant>
+		</Meeting>
+		<PlanGoal>
+			<GoalIdentifier>1</GoalIdentifier>
+			<PlanGoalType>uri://ed-fi.org/PlanGoalTypeDescriptor#Career Goal</PlanGoalType>
+			<GoalDetails>Athletic trainer</GoalDetails>
+			<GoalAchievementPeriodPeriod>
+				<BeginDate>2021-09-15</BeginDate>
+			</GoalAchievementPeriodPeriod>
+		</PlanGoal>
+		<PlanNarrative>Student plans to pursue a career in sports medicine.</PlanNarrative>
+	</StudentGraduationPlan>
 	<CrisisEvent>
 		<CrisisEventName>Winter Storm Sasha</CrisisEventName>
 		<CrisisType>uri://ed-fi.org/CrisisTypeDescriptor#Winter Storm</CrisisType>
