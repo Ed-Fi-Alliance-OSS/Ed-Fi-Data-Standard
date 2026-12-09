@@ -501466,7 +501466,7 @@
 				<StudentUniqueId>604822</StudentUniqueId>
 			</StudentIdentity>
 		</StudentReference>
-		<BeginDate>2021-09-15</BeginDate>
+		<PlanBeginDate>2021-09-15</PlanBeginDate>
 		<SchoolYear>2021-2022</SchoolYear>
 		<PlanChoice>
 			<PlanChoiceType>uri://ed-fi.org/PlanChoiceTypeDescriptor#Career Cluster</PlanChoiceType>
