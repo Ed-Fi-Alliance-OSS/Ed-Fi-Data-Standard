@@ -7739,9 +7739,9 @@
               <xs:documentation>The student the plan is for.</xs:documentation>
             </xs:annotation>
           </xs:element>
-          <xs:element name="BeginDate" type="xs:date">
+          <xs:element name="PlanBeginDate" type="xs:date">
             <xs:annotation>
-              <xs:documentation>Date the plan becomes active or is identified. Distinguishes revisions within the same school year. When a plan is amended, the amended plan is a new record with a new BeginDate.</xs:documentation>
+              <xs:documentation>Date the plan becomes active or is identified. Distinguishes revisions within the same school year. When a plan is amended, the amended plan is a new record with a new PlanBeginDate. Ed-Fi recommends inclusive dates, but states may define dates as inclusive or exclusive. For calculations, align with local guidelines.</xs:documentation>
             </xs:annotation>
           </xs:element>
           <xs:element name="SchoolYear" type="SchoolYearType">
@@ -7767,14 +7767,14 @@
               <xs:documentation>Human-readable name of the plan.</xs:documentation>
             </xs:annotation>
           </xs:element>
-          <xs:element name="EndDate" type="xs:date" minOccurs="0">
+          <xs:element name="PlanEndDate" type="xs:date" minOccurs="0">
             <xs:annotation>
-              <xs:documentation>Last date on which the plan is active (inclusive). When a plan is amended, the prior record is ended by setting its EndDate to the day before the new record's BeginDate.</xs:documentation>
+              <xs:documentation>Last date on which the plan is active (inclusive). When a plan is amended, the prior record is ended by setting its PlanEndDate to the day before the new record's PlanBeginDate. Ed-Fi recommends inclusive dates, but states may define dates as inclusive or exclusive. For calculations, align with local guidelines.</xs:documentation>
             </xs:annotation>
           </xs:element>
           <xs:element name="FinalizedDate" type="xs:date" minOccurs="0">
             <xs:annotation>
-              <xs:documentation>Date the plan was finalized. A plan without a FinalizedDate is not yet final.</xs:documentation>
+              <xs:documentation>Date the plan was finalized. A plan without a FinalizedDate is not yet final.Ed-Fi recommends inclusive dates, but states may define dates as inclusive or exclusive. For calculations, align with local guidelines.</xs:documentation>
             </xs:annotation>
           </xs:element>
           <xs:element name="Meeting" type="Meeting" minOccurs="0" maxOccurs="unbounded">
@@ -21150,9 +21150,9 @@
           <xs:documentation>The student the plan is for.</xs:documentation>
         </xs:annotation>
       </xs:element>
-      <xs:element name="BeginDate" type="xs:date">
+      <xs:element name="PlanBeginDate" type="xs:date">
         <xs:annotation>
-          <xs:documentation>Date the plan becomes active or is identified. Distinguishes revisions within the same school year. When a plan is amended, the amended plan is a new record with a new BeginDate.</xs:documentation>
+          <xs:documentation>Date the plan becomes active or is identified. Distinguishes revisions within the same school year. When a plan is amended, the amended plan is a new record with a new PlanBeginDate. Ed-Fi recommends inclusive dates, but states may define dates as inclusive or exclusive. For calculations, align with local guidelines.</xs:documentation>
         </xs:annotation>
       </xs:element>
       <xs:element name="SchoolYear" type="SchoolYearType">
