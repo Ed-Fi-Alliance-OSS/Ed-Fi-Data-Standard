@@ -7719,6 +7719,83 @@
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
+  <xs:complexType name="StudentGraduationPlan">
+    <xs:annotation>
+      <xs:documentation>This entity links a student to a GraduationPlan and records the student’s plan for a school year, including its designation, effective dates, finalization, narrative, meetings, choices, and goals.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Domain Entity</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:complexContent>
+      <xs:extension base="ComplexObjectType">
+        <xs:sequence>
+          <xs:element name="GraduationPlanReference" type="GraduationPlanReferenceType">
+            <xs:annotation>
+              <xs:documentation>The graduation plan the student is following.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="StudentReference" type="StudentReferenceType">
+            <xs:annotation>
+              <xs:documentation>The student the plan is for.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="PlanBeginDate" type="xs:date">
+            <xs:annotation>
+              <xs:documentation>Date the plan becomes active or is identified. Distinguishes revisions within the same school year. When a plan is amended, the amended plan is a new record with a new PlanBeginDate. Ed-Fi recommends inclusive dates, but states may define dates as inclusive or exclusive. For calculations, align with local guidelines.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="SchoolYear" type="SchoolYearType">
+            <xs:annotation>
+              <xs:documentation>The school year in which the plan is active.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="PlanChoice" type="PlanChoice" maxOccurs="unbounded">
+            <xs:annotation>
+              <xs:documentation>Structured selections in the plan; at least one is required.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="PlanDesignation" type="PlanDesignationDescriptorReferenceType">
+            <xs:annotation>
+              <xs:documentation>Whether this is the student's Primary or an Alternative plan.</xs:documentation>
+              <xs:appinfo>
+                <ann:Descriptor>PlanDesignationDescriptor</ann:Descriptor>
+              </xs:appinfo>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="PlanName" type="PlanName">
+            <xs:annotation>
+              <xs:documentation>Human-readable name of the plan.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="PlanEndDate" type="xs:date" minOccurs="0">
+            <xs:annotation>
+              <xs:documentation>Last date on which the plan is active (inclusive). When a plan is amended, the prior record is ended by setting its PlanEndDate to the day before the new record's PlanBeginDate. Ed-Fi recommends inclusive dates, but states may define dates as inclusive or exclusive. For calculations, align with local guidelines.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="FinalizedDate" type="xs:date" minOccurs="0">
+            <xs:annotation>
+              <xs:documentation>Date the plan was finalized. A plan without a FinalizedDate is not yet final.Ed-Fi recommends inclusive dates, but states may define dates as inclusive or exclusive. For calculations, align with local guidelines.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="Meeting" type="Meeting" minOccurs="0" maxOccurs="unbounded">
+            <xs:annotation>
+              <xs:documentation>Meetings about the plan.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="PlanGoal" type="PlanGoal" minOccurs="0" maxOccurs="unbounded">
+            <xs:annotation>
+              <xs:documentation>Student goal statements.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="PlanNarrative" type="PlanNarrative" minOccurs="0">
+            <xs:annotation>
+              <xs:documentation>Free-text narrative for the plan.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
   <xs:complexType name="StudentHealth">
     <xs:annotation>
       <xs:documentation>This entity stores the student health records.</xs:documentation>
@@ -21055,6 +21132,55 @@
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
+  <xs:complexType name="StudentGraduationPlanIdentityType">
+    <xs:annotation>
+      <xs:documentation>Identity of a StudentGraduationPlan.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Identity</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="GraduationPlanReference" type="GraduationPlanReferenceType">
+        <xs:annotation>
+          <xs:documentation>The graduation plan the student is following.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="StudentReference" type="StudentReferenceType">
+        <xs:annotation>
+          <xs:documentation>The student the plan is for.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="PlanBeginDate" type="xs:date">
+        <xs:annotation>
+          <xs:documentation>Date the plan becomes active or is identified. Distinguishes revisions within the same school year. When a plan is amended, the amended plan is a new record with a new PlanBeginDate. Ed-Fi recommends inclusive dates, but states may define dates as inclusive or exclusive. For calculations, align with local guidelines.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="SchoolYear" type="SchoolYearType">
+        <xs:annotation>
+          <xs:documentation>The school year in which the plan is active.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="StudentGraduationPlanReferenceType">
+    <xs:annotation>
+      <xs:documentation>Provides alternative references for a StudentGraduationPlan. Use XML IDREF to reference a record that is included in the interchange. Use the identity type to look up a record that was loaded previously.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Extended Reference</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:complexContent>
+      <xs:extension base="ReferenceType">
+        <xs:sequence>
+          <xs:element name="StudentGraduationPlanIdentity" type="StudentGraduationPlanIdentityType" minOccurs="0">
+            <xs:annotation>
+              <xs:documentation>Identity of a StudentGraduationPlan.</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
   <xs:complexType name="StudentHealthIdentityType">
     <xs:annotation>
       <xs:documentation>Identity of a StudentHealth.</xs:documentation>
@@ -31278,6 +31404,28 @@
     </xs:annotation>
     <xs:restriction base="xs:string">
       <xs:maxLength value="120" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="PlanName">
+    <xs:annotation>
+      <xs:documentation>Human-readable name of the plan.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Simple</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="120" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="PlanNarrative">
+    <xs:annotation>
+      <xs:documentation>Free-text narrative for the plan.</xs:documentation>
+      <xs:appinfo>
+        <ann:TypeGroup>Simple</ann:TypeGroup>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:maxLength value="2048" />
     </xs:restriction>
   </xs:simpleType>
   <xs:simpleType name="PositionControlNumber">
