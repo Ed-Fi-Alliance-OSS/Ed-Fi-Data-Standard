@@ -28561,7 +28561,7 @@
           <xs:documentation>The goal statement (e.g., Veterinarian).</xs:documentation>
         </xs:annotation>
       </xs:element>
-      <xs:element name="GoalAchievementPeriodPeriod" type="Period" minOccurs="0">
+      <xs:element name="GoalAchievementPeriod" type="Period" minOccurs="0">
         <xs:annotation>
           <xs:documentation>The time period for which the goal is applicable or effective, with BeginDate (required) and EndDate (optional).</xs:documentation>
         </xs:annotation>
