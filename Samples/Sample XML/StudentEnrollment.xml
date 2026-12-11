@@ -501512,9 +501512,9 @@
 			<GoalIdentifier>1</GoalIdentifier>
 			<PlanGoalType>uri://ed-fi.org/PlanGoalTypeDescriptor#Career Goal</PlanGoalType>
 			<GoalDetails>Athletic trainer</GoalDetails>
-			<GoalAchievementPeriodPeriod>
+			<GoalAchievementPeriod>
 				<BeginDate>2021-09-15</BeginDate>
-			</GoalAchievementPeriodPeriod>
+			</GoalAchievementPeriod>
 		</PlanGoal>
 		<PlanNarrative>Student plans to pursue a career in sports medicine.</PlanNarrative>
 	</StudentGraduationPlan>
