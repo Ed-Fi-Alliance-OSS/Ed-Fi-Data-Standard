@@ -70,5 +70,6 @@
       "**/*.pcap",
       "**/*.vsdx",
       "**/*.dacpac"
-    ]
+    ],
+    "maxFileSizeBytes": 52428800
   }

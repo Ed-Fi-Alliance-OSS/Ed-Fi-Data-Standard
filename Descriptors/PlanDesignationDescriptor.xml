@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:ann="http://ed-fi.org/annotation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../Schemas/Bulk/Interchange-Descriptors.xsd">
+	<PlanDesignationDescriptor>
+		<CodeValue>Alternative</CodeValue>
+		<ShortDescription>Alternative</ShortDescription>
+		<Description>An alternative graduation plan that the student may follow instead of the primary plan.</Description>
+		<Namespace>uri://ed-fi.org/PlanDesignationDescriptor</Namespace>
+	</PlanDesignationDescriptor>
+	<PlanDesignationDescriptor>
+		<CodeValue>Primary</CodeValue>
+		<ShortDescription>Primary</ShortDescription>
+		<Description>The graduation plan the student is primarily following.</Description>
+		<Namespace>uri://ed-fi.org/PlanDesignationDescriptor</Namespace>
+	</PlanDesignationDescriptor>
+</InterchangeDescriptors>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:ann="http://ed-fi.org/annotation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../Schemas/Bulk/Interchange-Descriptors.xsd">
+	<ChoiceStatusDescriptor>
+		<CodeValue>Completed</CodeValue>
+		<ShortDescription>Completed</ShortDescription>
+		<Description>The student has completed the choice.</Description>
+		<Namespace>uri://ed-fi.org/ChoiceStatusDescriptor</Namespace>
+	</ChoiceStatusDescriptor>
+	<ChoiceStatusDescriptor>
+		<CodeValue>Declined</CodeValue>
+		<ShortDescription>Declined</ShortDescription>
+		<Description>The student has declined the choice.</Description>
+		<Namespace>uri://ed-fi.org/ChoiceStatusDescriptor</Namespace>
+	</ChoiceStatusDescriptor>
+	<ChoiceStatusDescriptor>
+		<CodeValue>Recommended</CodeValue>
+		<ShortDescription>Recommended</ShortDescription>
+		<Description>The choice was recommended to the student but has not been selected.</Description>
+		<Namespace>uri://ed-fi.org/ChoiceStatusDescriptor</Namespace>
+	</ChoiceStatusDescriptor>
+	<ChoiceStatusDescriptor>
+		<CodeValue>Selected</CodeValue>
+		<ShortDescription>Selected</ShortDescription>
+		<Description>The student has selected the choice.</Description>
+		<Namespace>uri://ed-fi.org/ChoiceStatusDescriptor</Namespace>
+	</ChoiceStatusDescriptor>
+	<ChoiceStatusDescriptor>
+		<CodeValue>Undecided</CodeValue>
+		<ShortDescription>Undecided</ShortDescription>
+		<Description>The student has not yet decided on the choice.</Description>
+		<Namespace>uri://ed-fi.org/ChoiceStatusDescriptor</Namespace>
+	</ChoiceStatusDescriptor>
+</InterchangeDescriptors>

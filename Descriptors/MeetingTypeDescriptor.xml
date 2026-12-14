@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:ann="http://ed-fi.org/annotation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../Schemas/Bulk/Interchange-Descriptors.xsd">
+	<MeetingTypeDescriptor>
+		<CodeValue>Initial Planning Meeting</CodeValue>
+		<ShortDescription>Initial Planning Meeting</ShortDescription>
+		<Description>A meeting held to develop the student's graduation plan for the first time.</Description>
+		<Namespace>uri://ed-fi.org/MeetingTypeDescriptor</Namespace>
+	</MeetingTypeDescriptor>
+	<MeetingTypeDescriptor>
+		<CodeValue>Plan Amendment Meeting</CodeValue>
+		<ShortDescription>Plan Amendment Meeting</ShortDescription>
+		<Description>A meeting held to change an existing graduation plan.</Description>
+		<Namespace>uri://ed-fi.org/MeetingTypeDescriptor</Namespace>
+	</MeetingTypeDescriptor>
+	<MeetingTypeDescriptor>
+		<CodeValue>Plan Finalization Meeting</CodeValue>
+		<ShortDescription>Plan Finalization Meeting</ShortDescription>
+		<Description>A meeting held to finalize the student's graduation plan.</Description>
+		<Namespace>uri://ed-fi.org/MeetingTypeDescriptor</Namespace>
+	</MeetingTypeDescriptor>
+	<MeetingTypeDescriptor>
+		<CodeValue>Plan Review Meeting</CodeValue>
+		<ShortDescription>Plan Review Meeting</ShortDescription>
+		<Description>A meeting held to review the student's graduation plan and progress toward it.</Description>
+		<Namespace>uri://ed-fi.org/MeetingTypeDescriptor</Namespace>
+	</MeetingTypeDescriptor>
+</InterchangeDescriptors>

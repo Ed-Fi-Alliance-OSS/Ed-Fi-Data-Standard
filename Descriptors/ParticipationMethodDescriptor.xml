@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:ann="http://ed-fi.org/annotation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../Schemas/Bulk/Interchange-Descriptors.xsd">
+	<ParticipationMethodDescriptor>
+		<CodeValue>Email</CodeValue>
+		<ShortDescription>Email</ShortDescription>
+		<Description>The participant took part by email.</Description>
+		<Namespace>uri://ed-fi.org/ParticipationMethodDescriptor</Namespace>
+	</ParticipationMethodDescriptor>
+	<ParticipationMethodDescriptor>
+		<CodeValue>In Person</CodeValue>
+		<ShortDescription>In Person</ShortDescription>
+		<Description>The participant attended the meeting in person.</Description>
+		<Namespace>uri://ed-fi.org/ParticipationMethodDescriptor</Namespace>
+	</ParticipationMethodDescriptor>
+	<ParticipationMethodDescriptor>
+		<CodeValue>Online</CodeValue>
+		<ShortDescription>Online</ShortDescription>
+		<Description>The participant took part online, without a live video connection.</Description>
+		<Namespace>uri://ed-fi.org/ParticipationMethodDescriptor</Namespace>
+	</ParticipationMethodDescriptor>
+	<ParticipationMethodDescriptor>
+		<CodeValue>Telephone</CodeValue>
+		<ShortDescription>Telephone</ShortDescription>
+		<Description>The participant took part by telephone.</Description>
+		<Namespace>uri://ed-fi.org/ParticipationMethodDescriptor</Namespace>
+	</ParticipationMethodDescriptor>
+	<ParticipationMethodDescriptor>
+		<CodeValue>Video Conference</CodeValue>
+		<ShortDescription>Video Conference</ShortDescription>
+		<Description>The participant took part by live video conference.</Description>
+		<Namespace>uri://ed-fi.org/ParticipationMethodDescriptor</Namespace>
+	</ParticipationMethodDescriptor>
+	<ParticipationMethodDescriptor>
+		<CodeValue>Other</CodeValue>
+		<ShortDescription>Other</ShortDescription>
+		<Description>Other</Description>
+		<Namespace>uri://ed-fi.org/ParticipationMethodDescriptor</Namespace>
+	</ParticipationMethodDescriptor>
+</InterchangeDescriptors>
