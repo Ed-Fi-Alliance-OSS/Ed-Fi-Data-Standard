@@ -107,6 +107,20 @@ erDiagram
         common RequiredAssessment "OC"
         common RequiredCertification "OC"
     }
+    StudentGraduationPlan {
+        reference GraduationPlan "I"
+        reference Student "I"
+        date PlanBeginDate "I"
+        enumeration SchoolYear "I"
+        object PlanChoice "RC"
+        descriptor PlanDesignation "R"
+        string PlanName "R"
+        date PlanEndDate "O"
+        date FinalizedDate "O"
+        object Meeting "OC"
+        object PlanGoal "OC"
+        string PlanNarrative "O"
+    }
     CrisisEvent {
     }
     StudentTransportation {
@@ -186,8 +200,13 @@ erDiagram
     StudentTransportation }o--|| Student : "HasAssociated"
     StudentTransportation }o--|| EducationOrganization : "HasAssociated"
     GraduationPlan }o--|| EducationOrganization : "HasAssociated"
+    StudentGraduationPlan }o--|| GraduationPlan : "IsIndividualizedAs"
+    StudentGraduationPlan }o--|| Student : "HasAssociated"
     AccountabilityRating }o--|| EducationOrganization : "HasAssociated"
     School ||--|| EducationOrganization : "IsA"
     School }o--o| LocalEducationAgency : "IsOrganizationalComponentOf"
     LocalEducationAgency }o--|| EducationOrganization : "IsA"
     LocalEducationAgency }o--o| LocalEducationAgency : "IsOrganizationalComponentOf"
+
+    style StudentGraduationPlan fill:#E1BEE7,stroke:#AA00FF,color:#000000
+    
