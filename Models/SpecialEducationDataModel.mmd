@@ -52,6 +52,14 @@ erDiagram
      common EducationOrganizationIndicator "OC"
  }
 
+StudentIEPResponsibleContactAssociation["StudentIEP<br/>ResponsibleContactAssociation"] {
+     reference StudentIEP "I"
+     reference Contact "I"
+     descriptor ContactResponsibility "I"
+     date ContactResponsibilityBeginDate "I"
+     date ContactResponsibilityEndDate "O"
+ }
+
  StudentIEPServicePrescription["StudentIEP<br/>ServicePrescription"] {
      reference StudentIEP "I"
      descriptor ServicePrescription "I"
@@ -120,14 +128,13 @@ erDiagram
     Student }|--o{ EducationOrganization : "HasAssociated"
     Student ||--o{ IDEAEvent : "HasAssociated"
     Student ||--o{ StudentIEP : "HasAssociated"
+    StudentIEPResponsibleContactAssociation }o--|| StudentIEP : "HasAssociated"
     StudentIEP }o--o{ IDEAEvent : "HasAssociated"
     Staff }o--o{ StudentIEPServicePrescription : "HasAssociated"
     StudentIEPGoal }o--o{ IDEAEvent : "HasAssociated"
     StudentIEP ||--o{ StudentIEPServiceDelivery : "HasAssociated"
     EducationOrganization ||--o{ StudentIEP : "HasAssociated"
 
-    style StudentIEP fill:#E1BEE7,stroke:#AA00FF,color:#000000
-    style IDEAEvent fill:#E1BEE7,stroke:#AA00FF,color:#000000
-    style StudentIEPServicePrescription fill:#E1BEE7,stroke:#AA00FF,color:#000000
-    style StudentIEPServiceDelivery fill:#E1BEE7,stroke:#AA00FF,color:#000000
-    style StudentIEPGoal fill:#E1BEE7,stroke:#AA00FF,color:#000000
+
+    style StudentIEPResponsibleContactAssociation fill:#E1BEE7,stroke:#AA00FF,color:#000000
+    

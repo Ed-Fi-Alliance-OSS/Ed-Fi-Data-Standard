@@ -69,6 +69,7 @@ erDiagram
         integer ContactPriority "O"
         string ContactRestrictions "O"
         bool LegalGuardian "O"
+        descriptor ContactResponsibility "OC"
     }
     Contact {
         string ContactUniqueId "I"
@@ -134,3 +135,5 @@ erDiagram
     StudentContactAssociation }o..|| Contact : "HasAssociated"
     StudentEducationOrganizationAssociation }o--|| Student : "HasAssociated"
     StudentEducationOrganizationAssociation }o--|| EducationOrganization : "HasAssociated"
+
+style StudentContactAssociation fill:#E1BEE7,stroke:#AA00FF,color:#000000
