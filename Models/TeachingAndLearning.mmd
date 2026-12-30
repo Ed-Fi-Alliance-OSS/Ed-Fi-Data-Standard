@@ -8,13 +8,13 @@ erDiagram
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     School {
         integer SchoolId "I"
@@ -47,26 +47,26 @@ erDiagram
     }
     Student {
         string StudentUniqueId "I"
-        common Name "R"
-        common BirthData "R"
-        common OtherName "OC"
+        object Name "R"
+        object BirthData "R"
+        object OtherName "OC"
         reference Person "O"
     }
     Staff {
         string StaffUniqueId "I"
-        common Name "R"
-        common OtherName "OC"
+        object Name "R"
+        object OtherName "OC"
         date BirthDate "O"
         descriptor HighestCompletedLevelOfEducation "O"
         decimal YearsOfPriorProfessionalExperience "O"
         decimal YearsOfPriorTeachingExperience "O"
         string LoginId "O"
         bool HighlyQualifiedTeacher "O"
-        common Recognition "OC"
+        object Recognition "OC"
         reference Credential "OC"
         reference Person "O"
         descriptor HighlyQualifiedAcademicSubject "OC"
-        common EducatorResearch "O"
+        object EducatorResearch "O"
         reference EducatorPreparationProgram "OC"
         reference OpenStaffPosition "O"
     }
@@ -75,7 +75,7 @@ erDiagram
         reference EducationOrganization "I"
         string CourseTitle "R"
         integer NumberOfParts "R"
-        common CourseIdentificationCode "RC"
+        object CourseIdentificationCode "RC"
         descriptor CourseLevelCharacteristic "OC"
         descriptor OfferedGradeLevel "OC"
         descriptor AcademicSubject "OC"
@@ -87,8 +87,8 @@ erDiagram
         bool HighSchoolCourseRequirement "O"
         descriptor CourseGPAApplicability "O"
         descriptor CourseDefinedBy "O"
-        common MinimumAvailableCredits "O"
-        common MaximumAvailableCredits "O"
+        object MinimumAvailableCredits "O"
+        object MaximumAvailableCredits "O"
         descriptor CareerPathway "O"
         integer MaxCompletionsForCredit "O"
     }
@@ -111,7 +111,7 @@ erDiagram
         descriptor EducationalEnvironment "O"
         descriptor MediumOfInstruction "O"
         descriptor PopulationServed "O"
-        common AvailableCredits "O"
+        object AvailableCredits "O"
         descriptor SectionCharacteristic "OC"
         descriptor InstructionLanguage "O"
         reference LocationSchool "O"
@@ -126,7 +126,7 @@ erDiagram
     ClassPeriod {
         reference School "I"
         string ClassPeriodName "I"
-        common MeetingTime "OC"
+        object MeetingTime "OC"
         bool OfficialAttendancePeriod "O"
     }
     Location {
@@ -147,11 +147,11 @@ erDiagram
     LearningStandard {
         string LearningStandardId "I"
         string Description "R"
-        common ContentStandard "R"
+        object ContentStandard "R"
         string Namespace "R"
         descriptor GradeLevel "RC"
         descriptor AcademicSubject "RC"
-        common LearningStandardIdentificationCode "OC"
+        object LearningStandardIdentificationCode "OC"
         string LearningStandardItemCode "O"
         string URI "O"
         string CourseTitle "O"
@@ -212,7 +212,7 @@ erDiagram
         date EndDate "O"
         descriptor ReasonExited "O"
         bool ServedOutsideOfRegularSession "O"
-        common ProgramParticipationStatus "OC"
+        object ProgramParticipationStatus "OC"
     }
     StudentSectionAssociation {
         reference Student "I"
@@ -224,7 +224,7 @@ erDiagram
         bool TeacherStudentDataLinkExclusion "O"
         descriptor AttemptStatus "O"
         reference Program "OC"
-        common DualCredit "O"
+        object DualCredit "O"
     }
     StaffSectionAssociation {
         reference Staff "I"
@@ -271,3 +271,4 @@ erDiagram
     GeneralStudentProgramAssociation }o..|| Program : "ParticipatesIn"
     GeneralStudentProgramAssociation }o..|| Student : "ParticipatesIn"
 
+style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000

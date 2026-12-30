@@ -18,7 +18,7 @@ erDiagram
     ClassPeriod {
         reference School "I"
         string ClassPeriodName "I"
-        common MeetingTime "OC"
+        object MeetingTime "OC"
         bool OfficialAttendancePeriod "O"
     }
     Session {
@@ -39,7 +39,7 @@ erDiagram
         descriptor EducationalEnvironment "O"
         descriptor MediumOfInstruction "O"
         descriptor PopulationServed "O"
-        common AvailableCredits "O"
+        object AvailableCredits "O"
         descriptor SectionCharacteristic "OC"
         descriptor InstructionLanguage "O"
         reference CourseOffering "I"
@@ -56,13 +56,13 @@ erDiagram
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     School {
         integer SchoolId "I"
@@ -88,3 +88,5 @@ erDiagram
     ClassPeriod }o--|| School : "HasAssociated"
     Session }|--|| School : "HasAssociated"
     Section ||--o{ ClassPeriod : "HasAssociated"
+
+style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000

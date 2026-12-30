@@ -10,7 +10,7 @@ erDiagram
         descriptor ProgramEvaluationType "I"
         descriptor ProgramEvaluationPeriod "I"
         string ProgramEvaluationDescription "O"
-        common ProgramEvaluationLevel "OC"
+        object ProgramEvaluationLevel "OC"
         decimal EvaluationMaxNumericRating "O"
         decimal EvaluationMinNumericRating "O"
     }
@@ -18,7 +18,7 @@ erDiagram
         reference ProgramEvaluation "I"
         string ProgramEvaluationObjectiveTitle "I"
         string ProgramEvaluationObjectiveDescription "O"
-        common ObjectiveProgramEvaluationLevel "OC"
+        object ObjectiveProgramEvaluationLevel "OC"
         decimal ObjectiveMaxNumericRating "O"
         decimal ObjectiveMinNumericRating "O"
         integer ObjectiveSortOrder "O"
@@ -28,7 +28,7 @@ erDiagram
         reference ProgramEvaluationObjective "O"
         string ProgramEvaluationElementTitle "I"
         string ProgramEvaluationElementDescription "O"
-        common ElementProgramEvaluationLevel "OC"
+        object ElementProgramEvaluationLevel "OC"
         decimal ElementMaxNumericRating "O"
         decimal ElementMinNumericRating "O"
         integer ElementSortOrder "O"
@@ -51,8 +51,8 @@ erDiagram
         string SummaryEvaluationComment "O"
         reference StaffEvaluatorStaff "O"
         string ExternalEvaluator "OC"
-        common StudentEvaluationObjective "OC"
-        common StudentEvaluationElement "OC"
+        object StudentEvaluationObjective "OC"
+        object StudentEvaluationElement "OC"
     }
     StudentEvaluationObjective {
         reference ProgramEvaluationObjective "I"
@@ -72,7 +72,7 @@ erDiagram
         descriptor ReasonExited "O"
         reference EducationOrganization "I"
         bool ServedOutsideOfRegularSession "O"
-        common ProgramParticipationStatus "OC"
+        object ProgramParticipationStatus "OC"
     }
     StaffProgramAssociation {
         reference Staff "I"
@@ -92,26 +92,26 @@ erDiagram
     }
     Student {
         string StudentUniqueId "I"
-        common Name "R"
-        common OtherName "OC"
-        common BirthData "R"
+        object Name "R"
+        object OtherName "OC"
+        object BirthData "R"
         reference Person "O"
     }
     Staff {
         string StaffUniqueId "I"
-        common Name "R"
-        common OtherName "OC"
+        object Name "R"
+        object OtherName "OC"
         date BirthDate "O"
         descriptor HighestCompletedLevelOfEducation "O"
         decimal YearsOfPriorProfessionalExperience "O"
         decimal YearsOfPriorTeachingExperience "O"
         string LoginId "O"
         bool HighlyQualifiedTeacher "O"
-        common Recognition "OC"
+        object Recognition "OC"
         reference Credential "OC"
         reference Person "O"
         descriptor HighlyQualifiedAcademicSubject "OC"
-        common EducatorResearch "O"
+        object EducatorResearch "O"
         reference EducatorPreparationProgram "OC"
         reference OpenStaffPosition "O"
     }
@@ -119,13 +119,13 @@ erDiagram
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     School {
         integer SchoolId "I"
@@ -169,3 +169,5 @@ erDiagram
     StaffProgramAssociation }o..|| Program : "HasAssociated"
     GeneralStudentProgramAssociation }o..|| Program : "HasAssociated"
     GeneralStudentProgramAssociation }o..|| Student : "HasAssociated"
+
+style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000

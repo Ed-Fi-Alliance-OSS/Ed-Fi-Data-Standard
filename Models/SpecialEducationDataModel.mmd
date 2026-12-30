@@ -16,7 +16,7 @@ erDiagram
      date IEPEndDate "R"
      descriptor IEPStatus "R"
      descriptor Accommodation "OC"
-     common Disability "OC"
+     object Disability "OC"
      reference IDEAEvent "OC"
      date IEPAmendedDate "O"
      bool MedicallyFragile "O"
@@ -43,13 +43,13 @@ erDiagram
      integer EducationOrganizationId "I"
      string NameOfInstitution "R"
      string ShortNameOfInstitution "O"
-     descriptor EducationOrganizationCategory "RC"
-     common Address "OC"
-     common InternationalAddress "OC"
-     common InstitutionTelephone "OC"
+     descriptor EducationOrganizationCategory "OC"
+     object Address "OC"
+     object InternationalAddress "OC"
+     object InstitutionTelephone "OC"
      string WebSite "O"
      descriptor OperationalStatus "O"
-     common EducationOrganizationIndicator "OC"
+     object EducationOrganizationIndicator "OC"
  }
 
  StudentIEPServicePrescription["StudentIEP<br/>ServicePrescription"] {
@@ -73,33 +73,33 @@ erDiagram
      descriptor ServiceDelivery "I"
      date ServiceDeliveryDate "I"
      reference IDEAEvent "OC"
-     common Provider "OC"
+     object Provider "OC"
      reference StudentIEPServicePrescription "O"
  }
 
  Student {
      string StudentUniqueId "I"
-     common Name "R"
-     common OtherName "OC"
-     common BirthData "R"
+     object Name "R"
+     object OtherName "OC"
+     object BirthData "R"
      reference Person "O"
  }
 
  Staff {
      string StaffUniqueId "I"
-     common Name "R"
-     common OtherName "OC"
+     object Name "R"
+     object OtherName "OC"
      date BirthDate "O"
      descriptor HighestCompletedLevelOfEducation "O"
      decimal YearsOfPriorProfessionalExperience "O"
      decimal YearsOfPriorTeachingExperience "O"
      string LoginId "O"
      bool HighlyQualifiedTeacher "O"
-     common Recognition "OC"
+     object Recognition "OC"
      reference Credential "OC"
      reference Person "O"
      descriptor HighlyQualifiedAcademicSubject "OC"
-     common EducatorResearch "O"
+     object EducatorResearch "O"
      reference EducatorPreparationProgram "OC"
      reference OpenStaffPosition "O"
  }
@@ -109,7 +109,7 @@ erDiagram
      string IEPGoalIdentifier "I"
      string IEPGoalDetails "R"
      descriptor IEPGoalType "R"
-     common GoalAchievementPeriod "O"
+     object GoalAchievementPeriod "O"
      reference IDEAEvent "OC"
  }
 
@@ -131,3 +131,5 @@ erDiagram
     style StudentIEPServicePrescription fill:#E1BEE7,stroke:#AA00FF,color:#000000
     style StudentIEPServiceDelivery fill:#E1BEE7,stroke:#AA00FF,color:#000000
     style StudentIEPGoal fill:#E1BEE7,stroke:#AA00FF,color:#000000
+
+    style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000

@@ -6,15 +6,15 @@ config:
 erDiagram
     Student {
         string StudentUniqueId "I"
-        common Name "R"
-        common OtherName "OC"
-        common BirthData "R"
+        object Name "R"
+        object OtherName "OC"
+        object BirthData "R"
         reference Person "O"
     }
     ReportCard {
         reference Grade "OC"
         reference StudentCompetencyObjective "OC"
-        common GradePointAverage "OC"
+        object GradePointAverage "OC"
         decimal NumberOfDaysAbsent "O"
         decimal NumberOfDaysInAttendance "O"
         integer NumberOfDaysTardy "O"
@@ -30,7 +30,7 @@ erDiagram
         descriptor PerformanceBaseConversion "O"
         reference StudentSectionAssociation "I"
         reference GradingPeriod "I"
-        common LearningStandardGrade "OC"
+        object LearningStandardGrade "OC"
         bool CurrentGradeIndicator "O"
         date CurrentGradeAsOfDate "O"
         string GradeEarnedDescription "O"
@@ -53,7 +53,7 @@ erDiagram
         bool TeacherStudentDataLinkExclusion "O"
         descriptor AttemptStatus "O"
         reference Program "OC"
-        common DualCredit "O"
+        object DualCredit "O"
     }
     GeneralStudentProgramAssociation {
         reference Student "I"
@@ -63,7 +63,7 @@ erDiagram
         descriptor ReasonExited "O"
         reference EducationOrganization "I"
         bool ServedOutsideOfRegularSession "O"
-        common ProgramParticipationStatus "OC"
+        object ProgramParticipationStatus "OC"
     }
     GradingPeriod {
         reference School "I"
@@ -90,7 +90,7 @@ erDiagram
         descriptor EducationalEnvironment "O"
         descriptor MediumOfInstruction "O"
         descriptor PopulationServed "O"
-        common AvailableCredits "O"
+        object AvailableCredits "O"
         descriptor SectionCharacteristic "OC"
         descriptor InstructionLanguage "O"
         reference CourseOffering "I"
@@ -114,10 +114,10 @@ erDiagram
     }
     LearningStandard {
         string LearningStandardId "I"
-        common LearningStandardIdentificationCode "OC"
+        object LearningStandardIdentificationCode "OC"
         string Description "R"
         string LearningStandardItemCode "O"
-        common ContentStandard "R"
+        object ContentStandard "R"
         string URI "O"
         descriptor GradeLevel "RC"
         descriptor AcademicSubject "RC"
@@ -132,13 +132,13 @@ erDiagram
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     ReportCard }o--o{ StudentCompetencyObjective : "HasAssociated"
     ReportCard ||--o{ Grade : "HasFunctional Component"
@@ -163,3 +163,5 @@ erDiagram
     GeneralStudentProgramAssociation }o--|| EducationOrganization : "HasAssociated"
     GeneralStudentProgramAssociation }o..|| Student : "HasAssociated"
     GeneralStudentProgramAssociation }o..|| Program : "HasAssociated"
+
+    style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000
