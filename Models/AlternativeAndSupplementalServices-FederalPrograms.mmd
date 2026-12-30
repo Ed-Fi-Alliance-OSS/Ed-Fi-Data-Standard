@@ -15,22 +15,22 @@ erDiagram
     }
     Student {
         string StudentUniqueId "I"
-        common Name "R"
-        common OtherName "OC"
-        common BirthData "R"
+        object Name "R"
+        object OtherName "OC"
+        object BirthData "R"
         reference Person "O"
     }
     EducationOrganization {
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     GeneralStudentProgramAssociation {
         reference Student "I"
@@ -40,24 +40,24 @@ erDiagram
         descriptor ReasonExited "O"
         reference EducationOrganization "I"
         bool ServedOutsideOfRegularSession "O"
-        common ProgramParticipationStatus "OC"
+        object ProgramParticipationStatus "OC"
     }
     StudentCTEProgramAssociation {
         bool NonTraditionalGenderStatus "O"
         bool PrivateCTEProgram "O"
         descriptor TechnicalSkillsAssessment "O"
-        common CTEProgramService "OC"
+        object CTEProgramService "OC"
     }
     StudentHomelessProgramAssociation {
         descriptor HomelessPrimaryNighttimeResidence "O"
         bool AwaitingFosterCare "O"
         bool HomelessUnaccompaniedYouth "O"
-        common HomelessProgramService "OC"
+        object HomelessProgramService "OC"
     }
     StudentLanguageInstructionProgramAssociation {
-        common EnglishLanguageProficiencyAssessment "OC"
+        object EnglishLanguageProficiencyAssessment "OC"
         bool EnglishLearnerParticipation "O"
-        common LanguageInstructionProgramService "OC"
+        object LanguageInstructionProgramService "OC"
         integer Dosage "O"
     }
     StudentMigrantEducationProgramAssociation {
@@ -70,25 +70,25 @@ erDiagram
         date QualifyingArrivalDate "O"
         date StateResidencyDate "O"
         date EligibilityExpirationDate "O"
-        common MigrantEducationProgramService "OC"
+        object MigrantEducationProgramService "OC"
     }
     StudentNeglectedOrDelinquentProgramAssociation {
         descriptor NeglectedOrDelinquentProgram "O"
         descriptor ELAProgressLevel "O"
         descriptor MathematicsProgressLevel "O"
-        common NeglectedOrDelinquentProgramService "OC"
+        object NeglectedOrDelinquentProgramService "OC"
     }
     StudentProgramAssociation {
-        common Service "OC"
+        object Service "OC"
     }
     StudentSchoolFoodServiceProgramAssociation {
         bool DirectCertification "O"
-        common SchoolFoodServiceProgramService "OC"
+        object SchoolFoodServiceProgramService "OC"
     }
     StudentSpecialEducationProgramAssociation {
         bool IdeaEligibility "O"
         descriptor SpecialEducationSetting "O"
-        common ServiceProvider "OC"
+        object ServiceProvider "OC"
         decimal SpecialEducationHoursPerWeek "O"
         decimal SchoolHoursPerWeek "O"
         bool ShortenedSchoolDayIndicator "O"
@@ -101,15 +101,15 @@ erDiagram
         date IEPReviewDueDate "O"
         date IEPBeginDate "O"
         date IEPEndDate "O"
-        common Disability "OC"
-        common SpecialEducationProgramService "OC"
+        object Disability "OC"
+        object SpecialEducationProgramService "OC"
         date SpecialEducationExitDate "O"
         descriptor SpecialEducationExitReason "O"
         string SpecialEducationExitExplained "O"
     }
     StudentTitleIPartAProgramAssociation {
         descriptor TitleIPartAParticipant "R"
-        common TitleIPartAProgramService "OC"
+        object TitleIPartAProgramService "OC"
     }
     StudentSpecialEducationProgramEligibilityAssociation {
         reference EducationOrganization "I"
@@ -158,3 +158,5 @@ erDiagram
     StudentSpecialEducationProgramAssociation ||--|| GeneralStudentProgramAssociation : "IsA"
     StudentTitleIPartAProgramAssociation ||--|| GeneralStudentProgramAssociation : "IsA"
     StudentSection504ProgramAssociation ||--|| GeneralStudentProgramAssociation : "IsA"
+
+style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000

@@ -74,22 +74,22 @@ erDiagram
     }
     Student {
         string StudentUniqueId "I"
-        common Name "R"
-        common OtherName "OC"
-        common BirthData "R"
+        object Name "R"
+        object OtherName "OC"
+        object BirthData "R"
         reference Person "O"
     }
     EducationOrganization {
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     School {
         integer SchoolId "I"
@@ -120,3 +120,5 @@ erDiagram
     StudentSchoolAssociation }o--o| Calendar : "HasAssociated"
     StudentSchoolAssociation }o--|| School : "HasAssociated"
     StudentSchoolAssociation }o--|| Student : "HasAssociated"
+
+style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000

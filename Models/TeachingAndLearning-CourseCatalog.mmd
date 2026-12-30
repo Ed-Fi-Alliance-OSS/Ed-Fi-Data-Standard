@@ -8,13 +8,13 @@ erDiagram
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     School {
         integer SchoolId "I"
@@ -50,7 +50,7 @@ erDiagram
         reference EducationOrganization "I"
         string CourseTitle "R"
         integer NumberOfParts "R"
-        common CourseIdentificationCode "RC"
+        object CourseIdentificationCode "RC"
         descriptor CourseLevelCharacteristic "OC"
         descriptor OfferedGradeLevel "OC"
         descriptor AcademicSubject "OC"
@@ -62,8 +62,8 @@ erDiagram
         bool HighSchoolCourseRequirement "O"
         descriptor CourseGPAApplicability "O"
         descriptor CourseDefinedBy "O"
-        common MinimumAvailableCredits "O"
-        common MaximumAvailableCredits "O"
+        object MinimumAvailableCredits "O"
+        object MaximumAvailableCredits "O"
         descriptor CareerPathway "O"
         integer MaxCompletionsForCredit "O"
     }
@@ -81,11 +81,11 @@ erDiagram
     LearningStandard {
         string LearningStandardId "I"
         string Description "R"
-        common ContentStandard "R"
+        object ContentStandard "R"
         string Namespace "R"
         descriptor GradeLevel "RC"
         descriptor AcademicSubject "RC"
-        common LearningStandardIdentificationCode "OC"
+        object LearningStandardIdentificationCode "OC"
         string LearningStandardItemCode "O"
         string URI "O"
         string CourseTitle "O"
@@ -105,3 +105,4 @@ erDiagram
     LearningStandard }o--o{ LearningStandard : "HasAssociatedEquivalence"
     School ||--|| EducationOrganization : "IsA"
     
+style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000

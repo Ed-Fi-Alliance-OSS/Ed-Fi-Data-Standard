@@ -8,13 +8,13 @@ erDiagram
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     EducationOrganizationIdentificationCode {
         reference EducationOrganization "I"
@@ -24,16 +24,16 @@ erDiagram
     }
     StateEducationAgency {
         integer StateEducationAgencyId "I"
-        common StateEducationAgencyAccountability "OC"
-        common StateEducationAgencyFederalFunds "OC"
+        object StateEducationAgencyAccountability "OC"
+        object StateEducationAgencyFederalFunds "OC"
         descriptor FederalLocaleCode "O"
     }
     LocalEducationAgency {
         integer LocalEducationAgencyId "I"
         descriptor LocalEducationAgencyCategory "R"
         descriptor CharterStatus "O"
-        common LocalEducationAgencyAccountability "OC"
-        common LocalEducationAgencyFederalFunds "OC"
+        object LocalEducationAgencyAccountability "OC"
+        object LocalEducationAgencyFederalFunds "OC"
         reference ParentLocalEducationAgency "O"
         reference EducationServiceCenter "O"
         reference StateEducationAgency "O"
@@ -104,7 +104,7 @@ erDiagram
     }
     CommunityProviderLicense {
         reference CommunityProvider "I"
-        common License "R"
+        object License "R"
     }
     OrganizationDepartment {
         integer OrganizationDepartmentId "I"
@@ -137,3 +137,5 @@ erDiagram
     CommunityProviderLicense }o--|| CommunityProvider : "HasAssociated"
     EducationOrganizationIdentificationCode }o--|| EducationOrganization : "HasAssociated"
     School |o--o{ PostSecondaryInstitution : "IsOrganizationComponentOf"
+
+style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000

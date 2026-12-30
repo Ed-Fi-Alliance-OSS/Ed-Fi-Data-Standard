@@ -6,19 +6,19 @@ config:
 erDiagram
     Staff {
         string StaffUniqueId "I"
-        common Name "R"
-        common OtherName "OC"
+        object Name "R"
+        object OtherName "OC"
         date BirthDate "O"
         descriptor HighestCompletedLevelOfEducation "O"
         decimal YearsOfPriorProfessionalExperience "O"
         decimal YearsOfPriorTeachingExperience "O"
         string LoginId "O"
         bool HighlyQualifiedTeacher "O"
-        common Recognition "OC"
+        object Recognition "OC"
         reference Credential "OC"
         reference Person "O"
         descriptor HighlyQualifiedAcademicSubject "OC"
-        common EducatorResearch "O"
+        object EducatorResearch "O"
         reference EducatorPreparationProgram "OC"
         reference OpenStaffPosition "O"
     }
@@ -32,19 +32,19 @@ erDiagram
     StaffDirectory {
         reference Staff "I"
         reference EducationOrganization "I"
-        common Address "OC"
-        common ElectronicMail "OC"
-        common InternationalAddress "OC"
-        common Telephone "OC"
+        object Address "OC"
+        object ElectronicMail "OC"
+        object InternationalAddress "OC"
+        object Telephone "OC"
     }
     StaffDemographic {
         reference Staff "I"
         reference EducationOrganization "I"
         descriptor AncestryEthnicOrigin "OC"
-        common Citizenship "O"
+        object Citizenship "O"
         string GenderIdentity "O"
         bool HispanicLatinoEthnicity "O"
-        common Language "OC"
+        object Language "OC"
         descriptor Race "OC"
         descriptor Sex "O"
         descriptor TribalAffiliation "OC"
@@ -96,18 +96,18 @@ erDiagram
         reference Staff "I"
         reference EducationOrganization "I"
         descriptor EmploymentStatus "I"
-        common EmploymentPeriod "R"
+        object EmploymentPeriod "R"
         string Department "O"
         decimal FullTimeEquivalency "O"
         date OfferDate "O"
         currency HourlyWage "O"
         currency AnnualWage "O"
         reference Credential "O"
-        common BackgroundCheck "OC"
+        object BackgroundCheck "OC"
         date ProbationCompleteDate "O"
-        common Salary "O"
+        object Salary "O"
         descriptor LengthOfContract "O"
-        common Seniority "OC"
+        object Seniority "OC"
         bool TenureTrack "O"
         bool Tenured "O"
     }
@@ -161,13 +161,13 @@ erDiagram
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     EducationServiceCenter {
         integer EducationServiceCenterId "I"
@@ -177,8 +177,8 @@ erDiagram
         integer LocalEducationAgencyId "I"
         descriptor LocalEducationAgencyCategory "R"
         descriptor CharterStatus "O"
-        common LocalEducationAgencyAccountability "OC"
-        common LocalEducationAgencyFederalFunds "OC"
+        object LocalEducationAgencyAccountability "OC"
+        object LocalEducationAgencyFederalFunds "OC"
         reference ParentLocalEducationAgency "O"
         reference EducationServiceCenter "O"
         reference StateEducationAgency "O"
@@ -186,8 +186,8 @@ erDiagram
     }
     StateEducationAgency {
         integer StateEducationAgencyId "I"
-        common StateEducationAgencyAccountability "OC"
-        common StateEducationAgencyFederalFunds "OC"
+        object StateEducationAgencyAccountability "OC"
+        object StateEducationAgencyFederalFunds "OC"
         descriptor FederalLocaleCode "O"
     }
     School {
@@ -241,5 +241,5 @@ erDiagram
     StaffSchoolAssociation }o..|| Staff : "HasAssociated"
     StaffSchoolAssociation }o..|| School : "HasAssociated"
 
-    
+    style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000
     

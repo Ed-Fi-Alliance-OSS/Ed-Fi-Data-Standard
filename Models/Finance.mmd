@@ -8,13 +8,13 @@ erDiagram
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     LocalAccount {
         string AccountIdentifier "I"
@@ -22,7 +22,7 @@ erDiagram
         integer FiscalYear "I"
         string AccountName "O"
         reference ChartOfAccount "R"
-        common ReportingTag "OC"
+        object ReportingTag "OC"
     }
     ChartOfAccount {
         string AccountIdentifier "I"
@@ -38,7 +38,7 @@ erDiagram
         reference ProgramProgramDimension "O"
         reference ProjectProjectDimension "O"
         reference SourceSourceDimension "O"
-        common ReportingTag "OC"
+        object ReportingTag "OC"
     }
     LocalBudget {
         reference LocalAccount "I"
@@ -122,19 +122,19 @@ erDiagram
     }
     Staff {
         string StaffUniqueId "I"
-        common Name "R"
-        common OtherName "OC"
+        object Name "R"
+        object OtherName "OC"
         date BirthDate "O"
         descriptor HighestCompletedLevelOfEducation "O"
         decimal YearsOfPriorProfessionalExperience "O"
         decimal YearsOfPriorTeachingExperience "O"
         string LoginId "O"
         bool HighlyQualifiedTeacher "O"
-        common Recognition "OC"
+        object Recognition "OC"
         reference Credential "OC"
         reference Person "O"
         descriptor HighlyQualifiedAcademicSubject "OC"
-        common EducatorResearch "O"
+        object EducatorResearch "O"
         reference EducatorPreparationProgram "OC"
         reference OpenStaffPosition "O"
     }
@@ -156,3 +156,5 @@ erDiagram
     LocalContractedStaff }o--|| Staff : "HasAssociated"
     LocalPayroll }o--|| LocalAccount : "HasAssociated"
     LocalPayroll }o--|| Staff : "HasAssociated"
+
+style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000

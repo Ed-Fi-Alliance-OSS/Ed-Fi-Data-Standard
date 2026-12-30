@@ -6,9 +6,9 @@ config:
 erDiagram
     Student {
         string StudentUniqueId "I"
-        common Name "R"
-        common OtherName "OC"
-        common BirthData "R"
+        object Name "R"
+        object OtherName "OC"
+        object BirthData "R"
         reference Person "O"
     }
     StudentSchoolAssociation {
@@ -44,29 +44,29 @@ erDiagram
         reference EducationOrganization "I"
         enumeration SchoolYear "I"
         descriptor Term "I"
-        common AcademicHonor "OC"
-        common ClassRanking "O"
-        common CumulativeAttemptedCredits "O"
-        common CumulativeEarnedCredits "O"
-        common SessionAttemptedCredits "O"
-        common SessionEarnedCredits "O"
-        common Diploma "OC"
-        common GradePointAverage "OC"
+        object AcademicHonor "OC"
+        object ClassRanking "O"
+        object CumulativeAttemptedCredits "O"
+        object CumulativeEarnedCredits "O"
+        object SessionAttemptedCredits "O"
+        object SessionEarnedCredits "O"
+        object Diploma "OC"
+        object GradePointAverage "OC"
         date ProjectedGraduationDate "O"
-        common Recognition "OC"
+        object Recognition "OC"
         reference ReportCard "OC"
     }
     GraduationPlan {
         descriptor GraduationPlanType "I"
         bool IndividualPlan "O"
-        common TotalRequiredCredits "R"
-        common CreditsBySubject "OC"
-        common CreditsByCourse "OC"
-        common CreditsByCreditCategory "OC"
+        object TotalRequiredCredits "R"
+        object CreditsBySubject "OC"
+        object CreditsByCourse "OC"
+        object CreditsByCreditCategory "OC"
         reference EducationOrganization "I"
         enumeration GraduationSchoolYear "I"
-        common RequiredAssessment "OC"
-        common RequiredCertification "OC"
+        object RequiredAssessment "OC"
+        object RequiredCertification "OC"
     }
     PostSecondaryEvent {
         date EventDate "I"
@@ -85,13 +85,13 @@ erDiagram
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     School {
         integer SchoolId "I"
@@ -124,3 +124,5 @@ erDiagram
     PostSecondaryEvent }o--o| PostSecondaryInstitution : "HasAssociated"
     PostSecondaryInstitution ||--|| EducationOrganization : "IsA"
     School ||--|| EducationOrganization : "IsA"
+
+style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000

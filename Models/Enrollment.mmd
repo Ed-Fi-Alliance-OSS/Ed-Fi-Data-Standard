@@ -6,33 +6,33 @@ config:
 erDiagram
     Student {
         string StudentUniqueId "I"
-        common Name "R"
-        common OtherName "OC"
-        common BirthData "R"
+        object Name "R"
+        object OtherName "OC"
+        object BirthData "R"
         reference Person "O"
     }
     StudentDirectory {
         reference Student "I"
         reference EducationOrganization "I"
-        common Address "OC"
-        common ElectronicMail "OC"
-        common InternationalAddress "OC"
-        common Telephone "OC"
+        object Address "OC"
+        object ElectronicMail "OC"
+        object InternationalAddress "OC"
+        object Telephone "OC"
     }
     StudentDemographic {
         reference Student "I"
         reference EducationOrganization "I"
         descriptor AncestryEthnicOrigin "OC"
-        common Citizenship "O"
-        common Disability "OC"
+        object Citizenship "O"
+        object Disability "OC"
         descriptor EconomicDisadvantage "O"
         string GenderIdentity "O"
         bool HispanicLatinoEthnicity "O"
-        common Language "OC"
+        object Language "OC"
         descriptor LimitedEnglishProficiency "O"
         descriptor Race "OC"
         descriptor Sex "O"
-        common StudentCharacteristic "OC"
+        object StudentCharacteristic "OC"
         descriptor SupporterMilitaryConnection "O"
         descriptor TribalAffiliation "OC"
     }
@@ -75,8 +75,8 @@ erDiagram
         reference Student "I"
         reference EducationOrganization "I"
         string ProfileThumbnail "O"
-        common CohortYear "OC"
-        common StudentIndicator "OC"
+        object CohortYear "OC"
+        object StudentIndicator "OC"
         string LoginId "O"
         descriptor PrimaryLearningDeviceAwayFromSchool "O"
         descriptor PrimaryLearningDeviceAccess "O"
@@ -85,7 +85,7 @@ erDiagram
         descriptor BarrierToInternetAccessInResidence "O"
         descriptor InternetAccessTypeInResidence "O"
         descriptor InternetPerformanceInResidence "O"
-        common DisplacedStudent "OC"
+        object DisplacedStudent "OC"
     }
     StudentEducationOrganizationResponsibilityAssociation {
         reference Student "I"
@@ -98,14 +98,14 @@ erDiagram
     GraduationPlan {
         descriptor GraduationPlanType "I"
         bool IndividualPlan "O"
-        common TotalRequiredCredits "R"
-        common CreditsBySubject "OC"
-        common CreditsByCourse "OC"
-        common CreditsByCreditCategory "OC"
+        object TotalRequiredCredits "R"
+        object CreditsBySubject "OC"
+        object CreditsByCourse "OC"
+        object CreditsByCreditCategory "OC"
         reference EducationOrganization "I"
         enumeration GraduationSchoolYear "I"
-        common RequiredAssessment "OC"
-        common RequiredCertification "OC"
+        object RequiredAssessment "OC"
+        object RequiredCertification "OC"
     }
     CrisisEvent {
     }
@@ -115,7 +115,7 @@ erDiagram
         descriptor TransportationPublicExpenseEligibilityType "O"
         descriptor TransportationType "O"
         string SpecialAccommodationRequirements "O"
-        common StudentBusDetails "O"
+        object StudentBusDetails "O"
     }
     AccountabilityRating {
         reference EducationOrganization "I"
@@ -130,20 +130,20 @@ erDiagram
         integer EducationOrganizationId "I"
         string NameOfInstitution "R"
         string ShortNameOfInstitution "O"
-        descriptor EducationOrganizationCategory "RC"
-        common Address "OC"
-        common InternationalAddress "OC"
-        common InstitutionTelephone "OC"
+        descriptor EducationOrganizationCategory "OC"
+        object Address "OC"
+        object InternationalAddress "OC"
+        object InstitutionTelephone "OC"
         string WebSite "O"
         descriptor OperationalStatus "O"
-        common EducationOrganizationIndicator "OC"
+        object EducationOrganizationIndicator "OC"
     }
     LocalEducationAgency {
         integer LocalEducationAgencyId "I"
         descriptor LocalEducationAgencyCategory "R"
         descriptor CharterStatus "O"
-        common LocalEducationAgencyAccountability "OC"
-        common LocalEducationAgencyFederalFunds "OC"
+        object LocalEducationAgencyAccountability "OC"
+        object LocalEducationAgencyFederalFunds "OC"
         reference ParentLocalEducationAgency "O"
         reference EducationServiceCenter "O"
         reference StateEducationAgency "O"
@@ -191,3 +191,5 @@ erDiagram
     School }o--o| LocalEducationAgency : "IsOrganizationalComponentOf"
     LocalEducationAgency }o--|| EducationOrganization : "IsA"
     LocalEducationAgency }o--o| LocalEducationAgency : "IsOrganizationalComponentOf"
+
+style EducationOrganization fill:#E1BEE7,stroke:#AA00FF,color:#000000
